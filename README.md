@@ -1,6 +1,6 @@
 <h1>Hola, soy David Mejía 👋</h1>
 
-**Desarrollador de Software Junior · Java & Spring Boot**
+**Desarrollador de Software Junior**
 
 Construyo el back-end de aplicaciones con Java y Spring Boot: APIs seguras, bien organizadas y pensadas para crecer.
 Estudio Ingeniería de Sistemas en la Universidad del Magdalena.
