@@ -57,6 +57,7 @@ Estudio Ingeniería de Sistemas en la Universidad del Magdalena.
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daavidmejia&layout=compact&langs_count=8&theme=github_dark&hide_border=true&title_color=39d353&bg_color=0d1117" />
 </p>
+
 ### 🤝 Conectemos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-jos%C3%A9-mej%C3%ADa-740b93339/)
