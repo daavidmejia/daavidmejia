@@ -47,7 +47,16 @@ Estudio Ingeniería de Sistemas en la Universidad del Magdalena.
 | **[FinCore](https://github.com/daavidmejia/NOMBRE-DEL-REPO)** | Back-end de un sistema bancario: clientes, cuentas, préstamos, tarjetas y transferencias, con POO y principios SOLID. | Java · POO · SOLID |
 
 ---
+## 📊 GitHub Analytics
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=daavidmejia&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&title_color=39d353&icon_color=39d353&text_color=c9d1d9&bg_color=0d1117" />
+  <img height="170" src="https://streak-stats.demolab.com?user=daavidmejia&theme=github-dark-blue&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353" />
+</p>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daavidmejia&layout=compact&langs_count=8&theme=github_dark&hide_border=true&title_color=39d353&bg_color=0d1117" />
+</p>
 ### 🤝 Conectemos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-jos%C3%A9-mej%C3%ADa-740b93339/)
