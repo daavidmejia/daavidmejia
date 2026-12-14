@@ -6,7 +6,7 @@ Construyo el back-end de aplicaciones con Java y Spring Boot: APIs seguras, bien
 Estudio Ingeniería de Sistemas en la Universidad del Magdalena.
 
 - 🔭 Trabajé en **PulsePass**, una plataforma full-stack para gestionar eventos y entradas.
-- 🌱 Aprendo cada día más sobre arquitectura, pruebas y el front-end con React.
+- 🌱 Aprendo cada día más sobre arquitectura, pruebas y front-end con React.
 - 🌐 Mi portafolio: **https://davidmejia.vercel.app/**
 - 📫 Escríbeme: **davidjosemejia741@gmail.com**
 
